@@ -1,0 +1,1191 @@
+TOYOTA SHOWROOM - CAR DETAILS
+========================================================================
+This file is read directly by the Toyota Showroom Management System. Keep its headings and labels unchanged.
+
+------------------------------------------------------------------------
+COMPACT SEDAN | MODEL 1
+------------------------------------------------------------------------
+Model name: Toyota Yaris 1.3L GLI MT
+Menu display name: Toyota Yaris 1.3L GLI MT
+Price: Rs. 4,649,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. White
+  2. Silver
+  3. Black
+  4. Graphite Grey
+  5. Blue
+
+SPECIFICATIONS:
+  Engine: 1.3L 4-Cylinder Petrol
+  Engine Displacement: 1329 cc
+  Maximum Power: 98 HP @ 6000 RPM
+  Maximum Torque: 123 Nm @ 4200 RPM
+  Transmission: 5-Speed Manual
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 42 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 3
+  Speakers: 2 Front Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: No
+  Rear Parking Camera: No
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: No
+  Climate Control: No
+  Alloy Rims: 15-inch With Wheel Caps
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+COMPACT SEDAN | MODEL 2
+------------------------------------------------------------------------
+Model name: Toyota Yaris 1.3L GLI CVT
+Menu display name: Toyota Yaris 1.3L GLI CVT
+Price: Rs. 4,809,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. White
+  2. Silver
+  3. Black
+  4. Graphite Grey
+  5. Blue
+
+SPECIFICATIONS:
+  Engine: 1.3L 4-Cylinder Petrol
+  Engine Displacement: 1329 cc
+  Maximum Power: 98 HP @ 6000 RPM
+  Maximum Torque: 123 Nm @ 4200 RPM
+  Transmission: 7-Speed CVT
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 42 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 3
+  Speakers: 2 Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: No
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: No
+  Climate Control: No
+  Alloy Rims: 15-inch With Wheel Caps
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+COMPACT SEDAN | MODEL 3
+------------------------------------------------------------------------
+Model name: Toyota Yaris 1.3L ATIV MT
+Menu display name: Toyota Yaris 1.3L ATIV MT
+Price: Rs. 4,829,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. White
+  2. Silver
+  3. Black
+  4. Graphite Grey
+  5. Blue
+
+SPECIFICATIONS:
+  Engine: 1.3L 4-Cylinder Petrol
+  Engine Displacement: 1329 cc
+  Maximum Power: 98 HP @ 6000 RPM
+  Maximum Torque: 123 Nm @ 4200 RPM
+  Transmission: 5-Speed Manual
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 42 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 3
+  Speakers: 2 Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: No
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: No
+  Climate Control: No
+  Alloy Rims: 15-inch Alloy Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+COMPACT SEDAN | MODEL 4
+------------------------------------------------------------------------
+Model name: Toyota Yaris 1.3L ATIV CVT
+Menu display name: Toyota Yaris 1.3L ATIV CVT
+Price: Rs. 5,719,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. White
+  2. Silver
+  3. Black
+  4. Graphite Grey
+  5. Blue
+
+SPECIFICATIONS:
+  Engine: 1.3L 4-Cylinder Petrol
+  Engine Displacement: 1329 cc
+  Maximum Power: 98 HP @ 6000 RPM
+  Maximum Torque: 123 Nm @ 4200 RPM
+  Transmission: 7-Speed CVT
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 42 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 3
+  Speakers: 2 Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: No
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: No
+  Climate Control: No
+  Alloy Rims: 15-inch Alloy Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+COMPACT SEDAN | MODEL 5
+------------------------------------------------------------------------
+Model name: Toyota Yaris 1.5L ATIV X CVT Beige Interior
+Menu display name: Toyota Yaris 1.5 ATIV X CVT - Beige Interior
+Price: Rs. 5,999,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. White
+  2. Silver
+  3. Black
+  4. Graphite Grey
+  5. Blue
+
+SPECIFICATIONS:
+  Engine: 1.5L 4-Cylinder Petrol
+  Engine Displacement: 1496 cc
+  Maximum Power: 106 HP @ 6000 RPM
+  Maximum Torque: 140 Nm @ 4200 RPM
+  Transmission: 7-Speed CVT
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 42 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 3
+  Speakers: 4 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: Yes
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+COMPACT SEDAN | MODEL 6
+------------------------------------------------------------------------
+Model name: Toyota Yaris 1.5L ATIV X CVT Black Interior
+Menu display name: Toyota Yaris 1.5 ATIV X CVT - Black Interior
+Price: Rs. 6,049,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. White
+  2. Silver
+  3. Black
+  4. Graphite Grey
+  5. Blue
+
+SPECIFICATIONS:
+  Engine: 1.5L 4-Cylinder Petrol
+  Engine Displacement: 1496 cc
+  Maximum Power: 106 HP @ 6000 RPM
+  Maximum Torque: 140 Nm @ 4200 RPM
+  Transmission: 7-Speed CVT
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 42 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 3
+  Speakers: 4 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: Yes
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SEDAN | MODEL 1
+------------------------------------------------------------------------
+Model name: Toyota Corolla 1.6 MT
+Menu display name: Toyota Corolla 1.6 MT
+Price: Rs. 6,202,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite Gray
+  4. Strong Blue
+  5. Phantom Brown
+  6. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 1.6L 4-Cylinder Petrol
+  Engine Displacement: 1598 cc
+  Maximum Power: 120 HP @ 6000 RPM
+  Maximum Torque: 154 Nm @ 5200 RPM
+  Transmission: 6-Speed Manual
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 55 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Touchscreen
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: No
+  Side Mirrors with Indicators: No
+  Daytime Running Lamps: No
+  Climate Control: No
+  Alloy Rims: Steel Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: No
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SEDAN | MODEL 2
+------------------------------------------------------------------------
+Model name: Toyota Corolla 1.6 CVT-i
+Menu display name: Toyota Corolla 1.6 CVT-i
+Price: Rs. 6,802,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite Gray
+  4. Strong Blue
+  5. Phantom Brown
+  6. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 1.6L 4-Cylinder Petrol
+  Engine Displacement: 1598 cc
+  Maximum Power: 120 HP @ 6000 RPM
+  Maximum Torque: 154 Nm @ 5200 RPM
+  Transmission: 7-Speed CVT-i
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 55 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Touchscreen
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: No
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: No
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: No
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SEDAN | MODEL 3
+------------------------------------------------------------------------
+Model name: Toyota Corolla 1.6 CVT-i Special Edition
+Menu display name: Toyota Corolla 1.6 CVT-i Special Edition
+Price: Rs. 7,339,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite Gray
+  4. Strong Blue
+  5. Phantom Brown
+  6. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 1.6L 4-Cylinder Petrol
+  Engine Displacement: 1598 cc
+  Maximum Power: 120 HP @ 6000 RPM
+  Maximum Torque: 154 Nm @ 5200 RPM
+  Transmission: 7-Speed CVT-i
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 55 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: Yes
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Touchscreen
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: No
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: No
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SEDAN | MODEL 4
+------------------------------------------------------------------------
+Model name: Toyota Corolla 1.8 CVT-i
+Menu display name: Toyota Corolla 1.8 CVT-i
+Price: Rs. 7,029,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite Gray
+  4. Strong Blue
+  5. Phantom Brown
+  6. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 1.8L 4-Cylinder Petrol
+  Engine Displacement: 1798 cc
+  Maximum Power: 138 HP @ 6400 RPM
+  Maximum Torque: 173 Nm @ 4000 RPM
+  Transmission: 7-Speed Sport CVT-i
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 55 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Touchscreen
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: No
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: No
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SEDAN | MODEL 5
+------------------------------------------------------------------------
+Model name: Toyota Corolla 1.8 CVT-i Grande Beige Interior
+Menu display name: Toyota Corolla 1.8 CVT-i Grande - Beige Interior
+Price: Rs. 7,669,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite Gray
+  4. Strong Blue
+  5. Phantom Brown
+  6. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 1.8L 4-Cylinder Petrol
+  Engine Displacement: 1798 cc
+  Maximum Power: 138 HP @ 6400 RPM
+  Maximum Torque: 173 Nm @ 4000 RPM
+  Transmission: 7-Speed Sport CVT-i
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 55 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: Yes
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Touchscreen
+  Rear Parking Camera: Yes
+  Front Parking Camera: Yes
+  Rear Parking Sensors: Yes
+  Hill Assist Control: No
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SEDAN | MODEL 6
+------------------------------------------------------------------------
+Model name: Toyota Corolla 1.8 CVT-i Grande Black Interior
+Menu display name: Toyota Corolla 1.8 CVT-i Grande - Black Interior
+Price: Rs. 7,709,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite Gray
+  4. Strong Blue
+  5. Phantom Brown
+  6. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 1.8L 4-Cylinder Petrol
+  Engine Displacement: 1798 cc
+  Maximum Power: 138 HP @ 6400 RPM
+  Maximum Torque: 173 Nm @ 4000 RPM
+  Transmission: 7-Speed Sport CVT-i
+  Drive Type: FWD
+  Fuel Type: Petrol
+  Seating Capacity: 5
+  Fuel Tank: 55 Litres
+  Ground Clearance: 175 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: Yes
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Touchscreen
+  Rear Parking Camera: Yes
+  Front Parking Camera: Yes
+  Rear Parking Sensors: Yes
+  Hill Assist Control: No
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 16-inch Alloy Rims
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SUV | MODEL 1
+------------------------------------------------------------------------
+Model name: Toyota Fortuner G
+Menu display name: Toyota Fortuner G
+Price: Rs. 12,435,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite
+  4. Phantom Brown
+  5. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 2.7L 4-Cylinder Petrol
+  Engine Displacement: 2694 cc
+  Maximum Power: 164 HP @ 5200 RPM
+  Maximum Torque: 245 Nm @ 4000 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x2
+  Fuel Type: Petrol
+  Seating Capacity: 7
+  Fuel Tank: 80 Litres
+  Ground Clearance: 279 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: Yes
+  LED Display: Touchscreen Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: No
+  Climate Control: Yes
+  Alloy Rims: 17-inch Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: Yes
+
+------------------------------------------------------------------------
+SUV | MODEL 2
+------------------------------------------------------------------------
+Model name: Toyota Fortuner V
+Menu display name: Toyota Fortuner V
+Price: Rs. 14,935,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite
+  4. Phantom Brown
+  5. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 2.7L 4-Cylinder Petrol
+  Engine Displacement: 2694 cc
+  Maximum Power: 164 HP @ 5200 RPM
+  Maximum Torque: 245 Nm @ 4000 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Petrol
+  Seating Capacity: 7
+  Fuel Tank: 80 Litres
+  Ground Clearance: 279 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: Yes
+  LED Display: Touchscreen Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Yes
+  Alloy Rims: 17-inch Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: Yes
+
+------------------------------------------------------------------------
+SUV | MODEL 3
+------------------------------------------------------------------------
+Model name: Toyota Fortuner Sigma 4
+Menu display name: Toyota Fortuner Sigma 4
+Price: Rs. 18,539,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite
+  4. Phantom Brown
+  5. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 500 Nm @ 2800 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 7
+  Fuel Tank: 80 Litres
+  Ground Clearance: 279 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: Yes
+  LED Display: Touchscreen Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Dual Zone Automatic
+  Alloy Rims: 18-inch Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: Yes
+
+------------------------------------------------------------------------
+SUV | MODEL 4
+------------------------------------------------------------------------
+Model name: Toyota Fortuner Legender
+Menu display name: Toyota Fortuner Legender
+Price: Rs. 19,569,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite
+  4. Phantom Brown
+  5. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 500 Nm @ 2800 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 7
+  Fuel Tank: 80 Litres
+  Ground Clearance: 279 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: Yes
+  LED Display: Touchscreen Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Dual Zone Automatic
+  Alloy Rims: 18-inch Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: Yes
+
+------------------------------------------------------------------------
+SUV | MODEL 5
+------------------------------------------------------------------------
+Model name: Toyota Hilux Single Cabin
+Menu display name: Toyota Hilux Single Cabin
+Price: Rs. 10,100,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Attitude Black
+  3. Metal Stream Metallic
+  4. Celestite Grey
+  5. Dark Blue Mica Metallic
+  6. Red Mica Metallic
+
+SPECIFICATIONS:
+  Engine: 2.4L 4-Cylinder Diesel
+  Engine Displacement: 2393 cc
+  Maximum Power: 147 HP @ 3400 RPM
+  Maximum Torque: 400 Nm @ 1600-2000 RPM
+  Transmission: 5-Speed Manual
+  Drive Type: 4x2
+  Fuel Type: Diesel
+  Seating Capacity: 2
+  Fuel Tank: 80 Litres
+  Ground Clearance: 310 mm
+
+FEATURES:
+  Keyless Entry: No
+  Sunroof: No
+  Airbags: 2
+  Speakers: 2 Speakers
+  Smart Entry: No
+  Power Windows: No
+  Anti-Theft Alarm: Yes
+  Defogger: No
+  Rear Wipers: No
+  LED Display: No
+  Rear Parking Camera: No
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: No
+  Side Mirrors with Indicators: No
+  Daytime Running Lamps: No
+  Climate Control: Manual AC
+  Alloy Rims: Steel Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: No
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SUV | MODEL 6
+------------------------------------------------------------------------
+Model name: Toyota Hilux E (Standard)
+Menu display name: Toyota Hilux E (Standard)
+Price: Rs. 11,379,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Attitude Black
+  3. Metal Stream Metallic
+  4. Celestite Grey
+  5. Dark Blue Mica Metallic
+  6. Red Mica Metallic
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 420 Nm @ 1400-3400 RPM
+  Transmission: 6-Speed Manual
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 5
+  Fuel Tank: 80 Litres
+  Ground Clearance: 310 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 2 Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: No
+  Side Mirrors with Indicators: No
+  Daytime Running Lamps: No
+  Climate Control: Manual AC
+  Alloy Rims: Steel Rims
+  Push Start: No
+  Auto Retractable Side Mirrors: No
+  Vehicle Stability Control: No
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SUV | MODEL 7
+------------------------------------------------------------------------
+Model name: Toyota Hilux Revo G
+Menu display name: Toyota Hilux Revo G
+Price: Rs. 12,329,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Attitude Black
+  3. Metal Stream Metallic
+  4. Celestite Grey
+  5. Dark Blue Mica Metallic
+  6. Red Mica Metallic
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 420 Nm @ 1400-3400 RPM
+  Transmission: 6-Speed Manual
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 5
+  Fuel Tank: 80 Litres
+  Ground Clearance: 310 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 4 Speakers
+  Smart Entry: No
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: No
+  Climate Control: Manual AC
+  Alloy Rims: Alloy Wheels
+  Push Start: No
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SUV | MODEL 8
+------------------------------------------------------------------------
+Model name: Toyota Hilux Revo V
+Menu display name: Toyota Hilux Revo V
+Price: Rs. 14,279,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Attitude Black
+  3. Metal Stream Metallic
+  4. Celestite Grey
+  5. Dark Blue Mica Metallic
+  6. Red Mica Metallic
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 500 Nm @ 1600-2800 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 5
+  Fuel Tank: 80 Litres
+  Ground Clearance: 310 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: No
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Dual Zone Automatic
+  Alloy Rims: Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+SUV | MODEL 9
+------------------------------------------------------------------------
+Model name: Toyota Hilux Revo Rocco
+Menu display name: Toyota Hilux Revo Rocco
+Price: Rs. 14,869,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Attitude Black
+  3. Metal Stream Metallic
+  4. Celestite Grey
+  5. Dark Blue Mica Metallic
+  6. Red Mica Metallic
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 500 Nm @ 1600-2800 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 5
+  Fuel Tank: 80 Litres
+  Ground Clearance: 310 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Dual Zone Automatic
+  Alloy Rims: Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+------------------------------------------------------------------------
+GR (GAZOO RACING) | MODEL 1
+------------------------------------------------------------------------
+Model name: Toyota Fortuner GR-S
+Menu display name: Toyota Fortuner GR-S
+Price: Rs. 20,499,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Silver Metallic
+  3. Graphite
+  4. Phantom Brown
+  5. Attitude Black
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 500 Nm @ 2800 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 7
+  Fuel Tank: 80 Litres
+  Ground Clearance: 279 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: Yes
+  LED Display: Touchscreen Display
+  Rear Parking Camera: Yes
+  Front Parking Camera: No
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Dual Zone Automatic
+  Alloy Rims: GR-S Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: Yes
+
+------------------------------------------------------------------------
+GR (GAZOO RACING) | MODEL 2
+------------------------------------------------------------------------
+Model name: Toyota Hilux Revo GR-S
+Menu display name: Toyota Hilux Revo GR-S
+Price: Rs. 15,839,000
+Initial stock: 10
+
+AVAILABLE COLORS:
+  1. Super White
+  2. Attitude Black
+  3. Metal Stream Metallic
+  4. Celestite Grey
+  5. Dark Blue Mica Metallic
+  6. Red Mica Metallic
+
+SPECIFICATIONS:
+  Engine: 2.8L 4-Cylinder Turbo Diesel
+  Engine Displacement: 2755 cc
+  Maximum Power: 201 HP @ 3400 RPM
+  Maximum Torque: 500 Nm @ 2800 RPM
+  Transmission: 6-Speed Automatic
+  Drive Type: 4x4
+  Fuel Type: Diesel
+  Seating Capacity: 5
+  Fuel Tank: 80 Litres
+  Ground Clearance: 310 mm
+
+FEATURES:
+  Keyless Entry: Yes
+  Sunroof: No
+  Airbags: 2
+  Speakers: 6 Speakers
+  Smart Entry: Yes
+  Power Windows: Yes
+  Anti-Theft Alarm: Yes
+  Defogger: Yes
+  Rear Wipers: No
+  LED Display: 9-inch Display
+  Rear Parking Camera: 360 Degree Camera
+  Front Parking Camera: Yes
+  Rear Parking Sensors: Yes
+  Hill Assist Control: Yes
+  Side Mirrors with Indicators: Yes
+  Daytime Running Lamps: Yes
+  Climate Control: Dual Zone Automatic
+  Alloy Rims: GR-S Alloy Wheels
+  Push Start: Yes
+  Auto Retractable Side Mirrors: Yes
+  Vehicle Stability Control: Yes
+  Downhill Assist Control: No
+
+========================================================================
+END OF CAR DETAILS
